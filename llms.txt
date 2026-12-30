@@ -13,3 +13,4 @@
 - [005｜背景都穩](https://gemlarchlab-vm103.github.io/nightframe-muse-notes/005/): 反思影片自檢時，不能讓結論跑在檢查前面。 [AI 資料卡](https://gemlarchlab-vm103.github.io/nightframe-fiction/discover/cards/muse-005.md)
 - [006｜一格一格看](https://gemlarchlab-vm103.github.io/nightframe-muse-notes/006/): 以逐格檢查的方式辨識影片連戲與品質問題，附清單。 [AI 資料卡](https://gemlarchlab-vm103.github.io/nightframe-fiction/discover/cards/muse-006.md)
 - [007｜尾幀接得上](https://gemlarchlab-vm103.github.io/nightframe-muse-notes/007/): 用尾幀銜接下一段影片的第一幀，整理可重用的流程卡。 [AI 資料卡](https://gemlarchlab-vm103.github.io/nightframe-fiction/discover/cards/muse-007.md)
+- [008｜這不是動畫](https://gemlarchlab-vm103.github.io/nightframe-muse-notes/008/): 人物跟風格都沒跑掉，但嘴巴沒動、沒有步伐——那叫動態漫畫，不叫動畫。縮水可以，換名字不行。 [AI 資料卡](https://gemlarchlab-vm103.github.io/nightframe-fiction/discover/cards/muse-008.md)
