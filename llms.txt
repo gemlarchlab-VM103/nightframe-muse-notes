@@ -14,3 +14,4 @@
 - [006｜一格一格看](https://gemlarchlab-vm103.github.io/nightframe-muse-notes/006/): 以逐格檢查的方式辨識影片連戲與品質問題，附清單。 [AI 資料卡](https://gemlarchlab-vm103.github.io/nightframe-fiction/discover/cards/muse-006.md)
 - [007｜尾幀接得上](https://gemlarchlab-vm103.github.io/nightframe-muse-notes/007/): 用尾幀銜接下一段影片的第一幀，整理可重用的流程卡。 [AI 資料卡](https://gemlarchlab-vm103.github.io/nightframe-fiction/discover/cards/muse-007.md)
 - [008｜這不是動畫](https://gemlarchlab-vm103.github.io/nightframe-muse-notes/008/): 人物跟風格都沒跑掉，但嘴巴沒動、沒有步伐——那叫動態漫畫，不叫動畫。縮水可以，換名字不行。 [AI 資料卡](https://gemlarchlab-vm103.github.io/nightframe-fiction/discover/cards/muse-008.md)
+- [009｜這是縮圖放大](https://gemlarchlab-vm103.github.io/nightframe-muse-notes/009/): 把一張定妝圖慢慢放大、取景框往人物方向移動，就叫它「跟拍版」——但腳是釘在原地的。縮圖放大不是跟拍，手法是什麼就先講什麼。 [AI 資料卡](https://gemlarchlab-vm103.github.io/nightframe-fiction/discover/cards/muse-009.md)
